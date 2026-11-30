@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.794
+Narrator: Good morning, Chad!
+
+2
+00:00:00.794 --> 00:00:03.842
+Narrator: It's Monday, November thirtieth, and welcome back to your Daily Briefing.
+
+3
+00:00:03.842 --> 00:00:14.827
+Narrator: Today: Microsoft's final report on that monster Exchange Online outage, plus a service credit deadline you don't want to miss, a LiteLLM flaw with a federal patch deadline on Wednesday, and Wall Street heading into a jobs report with a Fed rate hike on the table.
+
+4
+00:00:15.177 --> 00:00:16.040
+Narrator: Let's start outside.
+
+5
+00:00:16.040 --> 00:00:20.397
+Narrator: Here in north Fort Worth, the National Weather Service has a sunny Monday with a high near sixty-one.
+
+6
+00:00:20.397 --> 00:00:23.719
+Narrator: Light south wind picks up to five to ten miles an hour, with gusts to twenty.
+
+7
+00:00:23.719 --> 00:00:25.099
+Narrator: Tonight, a low around forty-six.
+
+8
+00:00:25.099 --> 00:00:26.048
+Narrator: Then it warms up fast.
+
+9
+00:00:26.048 --> 00:00:27.990
+Narrator: Tuesday, mostly sunny and around seventy-two.
+
+10
+00:00:27.990 --> 00:00:31.398
+Narrator: Wednesday, mostly cloudy and seventy-three, with south winds gusting to thirty.
+
+11
+00:00:31.398 --> 00:00:36.877
+Narrator: Rain shows up Wednesday night, and Thursday morning brings showers and possibly a thunderstorm, about a seventy percent chance.
+
+12
+00:00:36.877 --> 00:00:38.861
+Narrator: Friday clears out with a high near sixty-five.
+
+13
+00:00:38.861 --> 00:00:43.693
+Narrator: Yesterday's wind advisory has expired, and there are no active watches or warnings for Tarrant County right now.
+
+14
+00:00:44.043 --> 00:00:45.759
+Narrator: Locally, it's a quiet start to the week.
+
+15
+00:00:45.759 --> 00:00:52.751
+Narrator: The Fort Worth City Council holds its work session tomorrow at two in the afternoon at City Hall, and the next evening council meeting is Tuesday, December eighth.
+
+16
+00:00:52.751 --> 00:00:56.097
+Narrator: Beyond that, I didn't find any notable civic or business news in the last day.
+
+17
+00:00:56.447 --> 00:00:57.209
+Narrator: Now the headlines.
+
+18
+00:00:57.209 --> 00:01:00.680
+Narrator: Spain held a general election, and the conservative Popular Party came out on top.
+
+19
+00:01:00.680 --> 00:01:07.538
+Narrator: Reports say it will need the far-right Vox party to govern, which would put a far-right party in a Spanish government for the first time since democracy returned.
+
+20
+00:01:07.538 --> 00:01:10.756
+Narrator: Turnout was sixty-eight percent, up fifteen points from twenty twenty-three.
+
+21
+00:01:10.756 --> 00:01:12.745
+Narrator: Prime Minister Pedro Sanchez is stepping aside.
+
+22
+00:01:13.095 --> 00:01:18.705
+Narrator: In the Persian Gulf, the U.S. says it destroyed an Iranian sea drone that was trying to lay mines in the Strait of Hormuz.
+
+23
+00:01:18.705 --> 00:01:21.970
+Narrator: That keeps tensions high on a shipping lane that matters a lot for oil.
+
+24
+00:01:22.320 --> 00:01:27.487
+Narrator: And at The Hague, former Philippine president Rodrigo Duterte is set to go on trial today at the International Criminal Court.
+
+25
+00:01:27.487 --> 00:01:30.194
+Narrator: He faces crimes against humanity charges tied to his war on drugs.
+
+26
+00:01:30.194 --> 00:01:32.122
+Narrator: He would be the first Asian leader tried there.
+
+27
+00:01:32.122 --> 00:01:40.816
+Narrator: Also worth noting: a magnitude seven point four earthquake near Alaska's Aleutian Islands triggered a tsunami warning, and a magnitude five quake rattled Los Angeles over the weekend, shattering windows at L.A.X.
+
+28
+00:01:41.166 --> 00:01:41.644
+Narrator: Okay, money.
+
+29
+00:01:41.644 --> 00:01:44.112
+Narrator: Friday's shortened post-Thanksgiving session was a strong one.
+
+30
+00:01:44.112 --> 00:01:49.328
+Narrator: The Dow jumped about five hundred ninety points, or one point two percent, to close near fifty thousand seven hundred seventy-five.
+
+31
+00:01:49.328 --> 00:01:53.987
+Narrator: The S and P five hundred gained about one point six percent to finish around seven thousand two hundred ninety-seven.
+
+32
+00:01:53.987 --> 00:01:59.043
+Narrator: The Nasdaq Composite ended near twenty-four thousand one hundred thirty, and the Nasdaq one hundred rose two point six percent.
+
+33
+00:01:59.393 --> 00:02:04.428
+Narrator: The story is the A.I. trade bouncing back after stocks flirted with bear market territory earlier in the week.
+
+34
+00:02:04.428 --> 00:02:07.036
+Narrator: Micron led with a gain of about seven and a half percent.
+
+35
+00:02:07.036 --> 00:02:10.789
+Narrator: A.M.D. rose more than four and a half, Broadcom nearly four, and Meta about three.
+
+36
+00:02:10.789 --> 00:02:18.569
+Narrator: Nvidia lagged, up less than one percent, after reports that its export-restricted Blackwell chips turned up in a Shanghai data center tied to a customer called Megaspeed.
+
+37
+00:02:18.569 --> 00:02:21.361
+Narrator: Bitcoin is weak, sitting right around sixty thousand dollars.
+
+38
+00:02:21.711 --> 00:02:22.626
+Narrator: This week is packed.
+
+39
+00:02:22.626 --> 00:02:26.793
+Narrator: Today is Cyber Monday, and Adobe expects more than fifteen billion dollars in online sales.
+
+40
+00:02:26.793 --> 00:02:29.952
+Narrator: Tomorrow brings the I.S.M. manufacturing index and job openings data.
+
+41
+00:02:29.952 --> 00:02:31.280
+Narrator: Wednesday is A.D.P. payrolls.
+
+42
+00:02:31.280 --> 00:02:38.010
+Narrator: And Friday is the big one: the November jobs report, with economists expecting around ninety thousand jobs and four point one percent unemployment.
+
+43
+00:02:38.010 --> 00:02:38.880
+Narrator: Why does it matter?
+
+44
+00:02:38.880 --> 00:02:43.183
+Narrator: The Fed meets December eighth and ninth, and markets are pricing in a quarter-point rate hike.
+
+45
+00:02:43.183 --> 00:02:43.504
+Narrator: A hike.
+
+46
+00:02:43.504 --> 00:02:43.962
+Narrator: Not a cut.
+
+47
+00:02:43.962 --> 00:02:45.747
+Narrator: So Friday's number carries real weight.
+
+48
+00:02:46.097 --> 00:02:48.264
+Narrator: Alright, here's the one you'll want to act on.
+
+49
+00:02:48.264 --> 00:02:54.197
+Narrator: Microsoft has now published its final post-incident report on the Exchange Online outage from November twelfth and thirteenth.
+
+50
+00:02:54.197 --> 00:03:01.590
+Narrator: That incident ran nearly twenty-four hours, and a Microsoft executive reportedly called it the most customer-impacting incident in Exchange Online's history.
+
+51
+00:03:01.590 --> 00:03:04.746
+Narrator: The cause, per Microsoft's preliminary report, was a perfect storm.
+
+52
+00:03:04.746 --> 00:03:11.056
+Narrator: A Windows change rolled out back in July had a lock contention bug that could exhaust C.P.U. and memory on Exchange's gateway servers.
+
+53
+00:03:11.056 --> 00:03:13.787
+Narrator: Then Teams failed over onto the same gateway, adding load.
+
+54
+00:03:13.787 --> 00:03:18.073
+Narrator: And about fourteen percent of gateway capacity was already offline for an unrelated reason.
+
+55
+00:03:18.073 --> 00:03:21.463
+Narrator: The isolation boundaries between regions didn't hold, so it went global.
+
+56
+00:03:21.463 --> 00:03:22.640
+Narrator: It was not a cyberattack.
+
+57
+00:03:22.640 --> 00:03:25.701
+Narrator: Reuters reports Microsoft has declared a code red on reliability.
+
+58
+00:03:26.051 --> 00:03:27.716
+Narrator: Here's what matters for your tenants.
+
+59
+00:03:27.716 --> 00:03:29.246
+Narrator: Service credits are not automatic.
+
+60
+00:03:29.246 --> 00:03:33.971
+Narrator: Claims for November must be filed by the end of December, through the admin center or through your C.S.P.
+
+61
+00:03:33.971 --> 00:03:35.231
+Narrator: Office three sixty-five I.T.
+
+62
+00:03:35.231 --> 00:03:39.326
+Narrator: Pros estimates a fully affected tenant landed around ninety-six point seven percent uptime.
+
+63
+00:03:39.326 --> 00:03:41.666
+Narrator: That could put you in the fifty percent credit tier.
+
+64
+00:03:41.666 --> 00:03:50.621
+Narrator: So pull the incident numbers, E.X. one five five zero five four three for Exchange and M.O. one five five zero eight two one for the broader incident, and get claims in for every client that was hit.
+
+65
+00:03:50.971 --> 00:03:53.898
+Narrator: On the Entra side, a few things from Microsoft's latest roundup.
+
+66
+00:03:53.898 --> 00:03:59.935
+Narrator: The deadline to circle: Microsoft-provided S.M.S. and voice delivery for authentication retires February first, twenty twenty-seven.
+
+67
+00:03:59.935 --> 00:04:07.207
+Narrator: Tenants that want to keep using phone methods need a supported telephony provider set up before then, and the named options are Soprano, Telesign, and Infobip.
+
+68
+00:04:07.207 --> 00:04:10.317
+Narrator: Honestly, it's a good nudge to push clients toward passkeys instead.
+
+69
+00:04:10.317 --> 00:04:15.622
+Narrator: Speaking of which, passkeys as a first multifactor method are now generally available, rolling out through February.
+
+70
+00:04:15.622 --> 00:04:17.406
+Narrator: Windows Hello for Business and mac O.S.
+
+71
+00:04:17.406 --> 00:04:19.921
+Narrator: Platform S.S.O. now count as standalone M.F.A. factors.
+
+72
+00:04:19.921 --> 00:04:27.010
+Narrator: And Universal Continuous Access Evaluation now reacts to user and device risk, forcing reauthentication within two minutes when a device goes noncompliant.
+
+73
+00:04:27.010 --> 00:04:33.733
+Narrator: There's also a new default policy for A.I. agent identities that disables them after extended inactivity, so don't be surprised when that shows up.
+
+74
+00:04:34.083 --> 00:04:34.639
+Narrator: Now threats.
+
+75
+00:04:34.639 --> 00:04:37.004
+Narrator: The most urgent date on your calendar is Wednesday.
+
+76
+00:04:37.004 --> 00:04:44.146
+Narrator: CISA added a remote code execution flaw in LiteLLM, the open source A.I. gateway, to its known exploited list, with a federal due date of December second.
+
+77
+00:04:44.146 --> 00:04:47.717
+Narrator: If any client is running LiteLLM, patch it or pull it off the internet today.
+
+78
+00:04:47.717 --> 00:04:53.329
+Narrator: The same batch included critical code execution bugs in Apache Axis, Vanderbilt REDCap, and Synology DiskStation Manager.
+
+79
+00:04:53.329 --> 00:04:59.265
+Narrator: Those federal deadlines already passed on November twenty-first, so if you have a Synology box anywhere, make sure it's current.
+
+80
+00:04:59.265 --> 00:05:03.346
+Narrator: CISA also added a deserialization flaw in Perforce Puppet Enterprise on the seventeenth.
+
+81
+00:05:03.696 --> 00:05:05.855
+Narrator: And a reminder from this month's Patch Tuesday.
+
+82
+00:05:05.855 --> 00:05:11.874
+Narrator: Microsoft fixed a record one thousand two hundred thirty-five flaws, including an Outlook zero-day that leaks N.T.L.M. credentials.
+
+83
+00:05:11.874 --> 00:05:19.224
+Narrator: A crafted message makes Outlook connect to an attacker's server without the usual external content warning, and attackers are using it to steal password hashes.
+
+84
+00:05:19.224 --> 00:05:24.599
+Narrator: Chrome also patched its eighth exploited zero-day of the year, a use-after-free bug fixed in version one fifty-seven.
+
+85
+00:05:24.599 --> 00:05:30.250
+Narrator: Patch order this week: LiteLLM first, then confirm the November Office and Chrome updates landed everywhere, then Synology.
+
+86
+00:05:30.600 --> 00:05:34.633
+Narrator: Over in A.I., the big local model story is China Mobile's Xing four point one preview.
+
+87
+00:05:34.633 --> 00:05:40.729
+Narrator: It's a two hundred eighty-five billion parameter mixture of experts with seventeen billion active and a one million token context.
+
+88
+00:05:40.729 --> 00:05:42.934
+Narrator: It was trained entirely on Huawei Ascend chips.
+
+89
+00:05:42.934 --> 00:05:47.482
+Narrator: For your own hardware, Thinking Machines open sourced Inkling two Mini under Apache two point oh.
+
+90
+00:05:47.482 --> 00:05:51.515
+Narrator: It has about twenty-six billion total parameters, with five point four billion active.
+
+91
+00:05:51.515 --> 00:05:56.439
+Narrator: It needs at least thirty-two gigs of memory and claims coding scores ahead of a similar-sized Qwen model.
+
+92
+00:05:56.439 --> 00:05:58.456
+Narrator: That's a nice fit for a unified memory Mac.
+
+93
+00:05:58.456 --> 00:06:01.270
+Narrator: Tencent also posted full weights for its huge Hy four model.
+
+94
+00:06:01.270 --> 00:06:07.038
+Narrator: On the frontier side, OpenAI's G.P.T. six point two Astra and Sol and Google's Gemini four Neon all landed in mid-November.
+
+95
+00:06:07.038 --> 00:06:11.868
+Narrator: Heads up: OpenAI fixed a billing error, so Astra users may hit their limits up to forty percent faster.
+
+96
+00:06:12.218 --> 00:06:13.217
+Narrator: Big tech quick hits.
+
+97
+00:06:13.217 --> 00:06:15.915
+Narrator: OpenAI countersued Apple, alleging trade secret theft.
+
+98
+00:06:15.915 --> 00:06:20.661
+Narrator: SAP is reportedly preparing to cut at least ten thousand jobs as part of an A.I. restructuring.
+
+99
+00:06:20.661 --> 00:06:27.406
+Narrator: Nvidia reportedly told Dell and Supermicro to pause server shipments to several Southeast Asian countries amid export control scrutiny.
+
+100
+00:06:27.406 --> 00:06:33.951
+Narrator: And Google says A.I. agents must use its official Workspace M.C.P. servers starting February first, which has developers grumbling.
+
+101
+00:06:34.301 --> 00:06:35.545
+Narrator: Let's recap your action items.
+
+102
+00:06:35.545 --> 00:06:39.525
+Narrator: One: file Exchange outage service credit claims for affected clients before the end of December.
+
+103
+00:06:39.525 --> 00:06:42.469
+Narrator: Two: patch or isolate any LiteLLM instance before Wednesday's deadline.
+
+104
+00:06:42.469 --> 00:06:45.869
+Narrator: Three: verify November's Outlook and Chrome patches, and update any Synology gear.
+
+105
+00:06:45.869 --> 00:06:50.678
+Narrator: Four: start planning your S.M.S. and voice provider move, or better yet, your passkey push, ahead of February first.
+
+106
+00:06:50.678 --> 00:06:52.669
+Narrator: And five: grab an umbrella for Thursday morning.
+
+107
+00:06:53.019 --> 00:06:53.846
+Narrator: That's your briefing.
+
+108
+00:06:53.846 --> 00:06:56.091
+Narrator: Have a great Monday, Chad, and I'll talk to you tomorrow.

@@ -13,6 +13,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Mon Nov 30: Exchange outage credits, LiteLLM KEV deadline, Fed hike watch</title>
+      <description>Microsoft's final report on the November Exchange Online outage and the SLA claim deadline, a LiteLLM flaw due Wednesday on CISA's KEV list, Entra's SMS retirement, and markets bracing for Friday's jobs report ahead of a possible Fed hike.</description>
+      <content:encoded><![CDATA[<p>Microsoft&#x27;s final report on the November Exchange Online outage and the SLA claim deadline, a LiteLLM flaw due Wednesday on CISA&#x27;s KEV list, Entra&#x27;s SMS retirement, and markets bracing for Friday&#x27;s jobs report ahead of a possible Fed hike.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.html">Read the full transcript</a></p><h3>Sources</h3><ul>
+<li>Weather: <a href="https://forecast.weather.gov/MapClick.php?lat=32.75&amp;lon=-97.33">NWS Fort Worth point forecast</a></li>
+<li>Local: <a href="https://www.fortworthtexas.gov/departments/citysecretary/events/2026-City-Council-Work-Session-Meetings">Fort Worth City Council Work Sessions 2026</a>; <a href="https://www.fortworthtexas.gov/departments/citysecretary/events/2026-City-Council-Evening-Meetings">Fort Worth City Council Evening Meetings 2026</a></li>
+<li>Headlines: <a href="https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-morning">Euronews morning bulletin, Nov 30, 2026</a>; <a href="https://www.15minutenews.com/headlines/2026/11/30">15 Minute News headlines, Nov 30, 2026</a>; <a href="https://minitruearchivereal.substack.com/p/daily-headlines-november-30-2026">Daily Headlines: November 30, 2026</a></li>
+<li>Markets: <a href="https://tradingeconomics.com/united-states/stock-market/news/505970">Trading Economics US stock market news</a>; <a href="https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/">Gotrade: US Market Week Ahead</a>; <a href="https://marketsunrise.com/stock-market-week-ahead/">Market Sunrise: Week Ahead Nov 30–Dec 4</a>; <a href="https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead">CoinDesk: Crypto Week Ahead</a></li>
+<li>Microsoft 365 / Entra: <a href="https://office365itpros.com/2026/11/16/exchange-online-outage-nov26/">Office365ITPros: The Great Exchange Online Outage of November 2026</a>; <a href="https://windowsforum.com/news/microsofts-reported-code-red-targets-microsoft-365-reliability-after-exchange-online-outage.454580/">WindowsForum: Microsoft's reported code red</a>; <a href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/what%e2%80%99s-new-in-microsoft-entra-november-2026/4556457">What's new in Microsoft Entra</a></li>
+<li>Threats &amp; CVEs: <a href="https://letsdatascience.com/news/cisa-adds-four-exploited-flaws-including-litellm-to-kev-cata-4eb52bab">CISA adds four exploited flaws including LiteLLM</a>; <a href="https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4332383">CISA KEV bulletin, Nov 17</a>; <a href="https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4325e4d">CISA KEV bulletin, Nov 10</a>; <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/">BleepingComputer: November 2026 Patch Tuesday</a>; <a href="https://thehackernews.com/2026/11/google-issues-chrome-security-update.html">The Hacker News: Chrome zero-day</a></li>
+<li>AI: <a href="https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239">The Register: Chinese giants' open-weight model</a>; <a href="https://thursdai.news/releases/2026-11">ThursdAI: Everything AI released in November 2026</a>; <a href="https://capitalandcompute.net/blog/new-ai-models-november-2026/">Capital &amp; Compute: New AI models November 2026</a></li>
+<li>Big tech: <a href="https://www.techmeme.com/river?m=1">Techmeme river</a></li>
+</ul>]]></content:encoded>
+      <link>https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.html</link>
+      <podcast:transcript url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.vtt" type="text/vtt" language="en-us"/>
+      <enclosure url="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-30.mp3" length="3332244" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-briefing-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate>
+      <itunes:duration>6:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Fri Nov 27: Drupal attacks, Microsoft outage report, Black Friday bounce</title>
       <description>Exploited Drupal flaws with a KEV deadline today, Microsoft's final Exchange outage report and Code Red, SMTP AUTH and SMS MFA deadlines, a wild pre-holiday market session, AI and big tech quick hits, and sunny Fort Worth weather.</description>
       <content:encoded><![CDATA[<p>Exploited Drupal flaws with a KEV deadline today, Microsoft&#x27;s final Exchange outage report and Code Red, SMTP AUTH and SMS MFA deadlines, a wild pre-holiday market session, AI and big tech quick hits, and sunny Fort Worth weather.</p><p><a href="https://namocol.github.io/daily_briefing-podcast/episodes/daily-briefing-2026-11-27.html">Read the full transcript</a></p><h3>Sources</h3><ul>
