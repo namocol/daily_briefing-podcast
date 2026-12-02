@@ -1,0 +1,453 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.827
+Narrator: Good morning, Chad!
+
+2
+00:00:00.827 --> 00:00:03.789
+Narrator: It's Wednesday, December 2, and welcome back to your Daily Briefing.
+
+3
+00:00:03.789 --> 00:00:12.587
+Narrator: Today: Wall Street says goodbye to Warren Buffett, an actively exploited Juniper router flaw lands on CISA's list, and you've got two weeks before Microsoft pulls the plug on its Windows companion apps.
+
+4
+00:00:12.937 --> 00:00:13.759
+Narrator: Let's start outside.
+
+5
+00:00:13.759 --> 00:00:16.557
+Narrator: The National Weather Service has a mild one for the Metroplex today.
+
+6
+00:00:16.557 --> 00:00:22.070
+Narrator: Mostly cloudy this morning, then partly sunny, with highs in the low seventies and a south breeze around ten to fifteen miles an hour.
+
+7
+00:00:22.070 --> 00:00:23.592
+Narrator: Enjoy it, because it changes tonight.
+
+8
+00:00:23.592 --> 00:00:28.200
+Narrator: Showers are likely after dark, about a seventy percent chance, with a few thunderstorms possible after midnight.
+
+9
+00:00:28.200 --> 00:00:32.273
+Narrator: Thursday looks like a near-certain washout, with showers and storms and highs in the low seventies.
+
+10
+00:00:32.273 --> 00:00:35.770
+Narrator: This is the same storm system that brought rare flood watches to Southern California.
+
+11
+00:00:35.770 --> 00:00:37.128
+Narrator: Friday dries out and turns sunny.
+
+12
+00:00:37.128 --> 00:00:43.834
+Narrator: Then there's another round of rain Saturday night, and much cooler air arrives Sunday night, with lows in the low forties and Monday highs only in the mid fifties.
+
+13
+00:00:43.834 --> 00:00:45.973
+Narrator: No watches or warnings for Tarrant County right now.
+
+14
+00:00:45.973 --> 00:00:47.619
+Narrator: Allow extra drive time Thursday morning.
+
+15
+00:00:47.969 --> 00:00:50.453
+Narrator: Now, local news, and this one is right in your backyard.
+
+16
+00:00:50.453 --> 00:00:54.799
+Narrator: BKV, a publicly traded natural gas producer, is weighing a move of its headquarters to Fort Worth.
+
+17
+00:00:54.799 --> 00:00:59.013
+Narrator: The proposed site is the former Galderma building on Heritage Parkway, up in the Alliance area.
+
+18
+00:00:59.013 --> 00:01:07.263
+Narrator: The deal calls for at least one hundred ten full-time jobs averaging about one hundred thousand dollars a year by the end of twenty twenty-eight, plus a twenty million dollar investment.
+
+19
+00:01:07.263 --> 00:01:11.300
+Narrator: In return, the city would offer a seven-year grant capped at five hundred thousand dollars.
+
+20
+00:01:11.300 --> 00:01:14.139
+Narrator: The City Council votes December eighth, so this isn't final yet.
+
+21
+00:01:14.489 --> 00:01:16.537
+Narrator: Over in Dallas, the Mavericks reversed course.
+
+22
+00:01:16.537 --> 00:01:18.942
+Narrator: Back in June they picked a site about ten miles north.
+
+23
+00:01:18.942 --> 00:01:26.958
+Narrator: Now they've reached a roughly three point two billion dollar deal to build a new arena and entertainment district downtown, near City Hall, and the Dallas City Council approved it.
+
+24
+00:01:26.958 --> 00:01:34.795
+Narrator: Owner Patrick Dumont covers about two point four billion dollars plus any overruns, and the city puts in about eight hundred eighty-five million through existing tax financing.
+
+25
+00:01:34.795 --> 00:01:37.779
+Narrator: The team stays at American Airlines Center until twenty thirty-two.
+
+26
+00:01:38.129 --> 00:01:38.900
+Narrator: Okay, the headlines.
+
+27
+00:01:38.900 --> 00:01:40.866
+Narrator: The big one: Warren Buffett has died at ninety-six.
+
+28
+00:01:40.866 --> 00:01:42.794
+Narrator: Berkshire Hathaway announced his death on Tuesday.
+
+29
+00:01:42.794 --> 00:01:49.425
+Narrator: His successor, Greg Abel, wrote that history will record Warren as the greatest investor of all time, and tributes came in from across business, including Apple's Tim Cook.
+
+30
+00:01:49.425 --> 00:01:54.321
+Narrator: Buffett gave up the Berkshire chairman title in September, the final step in a succession plan that's been in motion for years.
+
+31
+00:01:54.321 --> 00:01:56.326
+Narrator: Expect to see Berkshire stock closely watched today.
+
+32
+00:01:56.676 --> 00:02:00.347
+Narrator: Second, the Supreme Court hears arguments today on bans on A.R. fifteen style rifles.
+
+33
+00:02:00.347 --> 00:02:01.772
+Narrator: There are two consolidated cases.
+
+34
+00:02:01.772 --> 00:02:07.128
+Narrator: One challenges a Cook County, Illinois ban, and the other challenges a Connecticut law passed after the Sandy Hook shooting.
+
+35
+00:02:07.128 --> 00:02:10.755
+Narrator: The question before the justices is whether these bans violate the Second Amendment.
+
+36
+00:02:10.755 --> 00:02:12.569
+Narrator: A ruling would likely come by next summer.
+
+37
+00:02:12.919 --> 00:02:13.814
+Narrator: Third, Nvidia C.E.O.
+
+38
+00:02:13.814 --> 00:02:15.290
+Narrator: Jensen Huang was on Capitol Hill.
+
+39
+00:02:15.290 --> 00:02:21.598
+Narrator: He met behind closed doors with the House Foreign Affairs Committee, which is examining whether sensitive information or chips reached China.
+
+40
+00:02:21.598 --> 00:02:30.410
+Narrator: In prepared remarks, Huang said he did not believe a former Megaspeed executive he'd had a relationship with was a Chinese intelligence asset, and he said he did not share confidential information.
+
+41
+00:02:30.410 --> 00:02:34.213
+Narrator: Committee chair Brian Mast wants what he called a damage assessment across the board.
+
+42
+00:02:34.213 --> 00:02:35.868
+Narrator: A public hearing is set for Thursday.
+
+43
+00:02:36.218 --> 00:02:36.695
+Narrator: Money time.
+
+44
+00:02:36.695 --> 00:02:38.385
+Narrator: Tuesday was a solid day on Wall Street.
+
+45
+00:02:38.385 --> 00:02:44.107
+Narrator: The Dow gained about one hundred twelve points, or two tenths of a percent, to close around fifty thousand nine hundred thirty-five.
+
+46
+00:02:44.107 --> 00:02:51.302
+Narrator: The S and P five hundred rose eight tenths of a percent, and the Nasdaq jumped one point three percent as the A.I. and chip trade bounced back after a rough November.
+
+47
+00:02:51.302 --> 00:02:55.636
+Narrator: Nvidia rose about two point seven percent, and A.M.D. and Broadcom each gained around three percent.
+
+48
+00:02:55.636 --> 00:02:59.451
+Narrator: Memory and storage names, including Micron, Seagate, and Western Digital, kept climbing.
+
+49
+00:02:59.451 --> 00:03:04.479
+Narrator: Cerebras surged more than twenty percent during the day on news of an Nvidia partnership, then gave some of it back.
+
+50
+00:03:04.829 --> 00:03:06.118
+Narrator: Here's the part worth watching.
+
+51
+00:03:06.118 --> 00:03:10.317
+Narrator: The ten-year Treasury yield jumped about thirteen basis points to roughly five point oh five percent.
+
+52
+00:03:10.317 --> 00:03:13.227
+Narrator: That's back above five percent for the first time in nearly two weeks.
+
+53
+00:03:13.227 --> 00:03:20.046
+Narrator: Strong job openings and manufacturing data reinforced expectations that the Fed will raise rates, not cut them, at its meeting next week, December eighth and ninth.
+
+54
+00:03:20.046 --> 00:03:23.123
+Narrator: Prediction markets had priced a quarter-point hike at over ninety percent.
+
+55
+00:03:23.123 --> 00:03:28.403
+Narrator: Brent crude jumped more than four percent to about ninety-one dollars a barrel on worries about renewed U.S. and Iran conflict.
+
+56
+00:03:28.403 --> 00:03:30.814
+Narrator: Gold was around thirty-six hundred fifty dollars an ounce.
+
+57
+00:03:30.814 --> 00:03:35.845
+Narrator: Today, the A.D.P. private payrolls report is due at eight fifteen Eastern, with expectations around eighty thousand jobs.
+
+58
+00:03:35.845 --> 00:03:39.255
+Narrator: The services survey comes Thursday, and the big November jobs report lands Friday.
+
+59
+00:03:39.605 --> 00:03:41.229
+Narrator: Alright, Microsoft three sixty-five.
+
+60
+00:03:41.229 --> 00:03:43.936
+Narrator: Okay, here's the one you'll want to act on for your tenants.
+
+61
+00:03:43.936 --> 00:03:48.538
+Narrator: On December sixteenth, the Calendar, People, and Files companion apps for Windows eleven stop working.
+
+62
+00:03:48.538 --> 00:03:53.637
+Narrator: If any of your clients pushed those through Intune, remove the Intune assignments first, then uninstall the apps.
+
+63
+00:03:53.637 --> 00:03:55.712
+Narrator: Otherwise Intune may just put them right back.
+
+64
+00:03:55.712 --> 00:03:56.434
+Narrator: No data is lost.
+
+65
+00:03:56.434 --> 00:04:01.081
+Narrator: Users still get calendars and contacts in Outlook and Teams, and files through OneDrive and SharePoint.
+
+66
+00:04:01.431 --> 00:04:02.821
+Narrator: The bigger deadline is coming.
+
+67
+00:04:02.821 --> 00:04:08.566
+Narrator: Microsoft-provided S.M.S. and voice authentication in Entra I.D. ends for most users on February first, twenty twenty-seven.
+
+68
+00:04:08.566 --> 00:04:11.067
+Narrator: Global admins and external users get until July first.
+
+69
+00:04:11.067 --> 00:04:17.044
+Narrator: After that, anyone whose only method is a text or phone call gets a blocking passkey registration prompt, and there's no opt-out.
+
+70
+00:04:17.044 --> 00:04:24.919
+Narrator: Use Microsoft's PowerShell script to find users still relying on S.M.S. or voice, and start moving them to passkeys, Windows Hello for Business, or F.I.D.O. two keys now.
+
+71
+00:04:24.919 --> 00:04:28.625
+Narrator: Doing that in December beats doing it in January with a help desk queue on fire.
+
+72
+00:04:28.975 --> 00:04:30.118
+Narrator: Now, threats and patching.
+
+73
+00:04:30.118 --> 00:04:32.755
+Narrator: Top of the list: a critical command injection flaw in H.P.E.
+
+74
+00:04:32.755 --> 00:04:35.348
+Narrator: Juniper's Session Smart Conductor and Session Smart Router.
+
+75
+00:04:35.348 --> 00:04:36.579
+Narrator: It's rated nine point eight.
+
+76
+00:04:36.579 --> 00:04:42.820
+Narrator: An unauthenticated attacker can hide commands in the data a device sends when it registers with the conductor, and those commands run as root.
+
+77
+00:04:42.820 --> 00:04:48.621
+Narrator: CISA added it to the Known Exploited Vulnerabilities catalog over the weekend, and new attacks were reported as recently as Tuesday.
+
+78
+00:04:48.621 --> 00:04:49.632
+Narrator: There is no workaround.
+
+79
+00:04:49.632 --> 00:04:56.532
+Narrator: Upgrade to version seven point oh point five, seven point one point seven, or seven point two point three, and review registration activity for anything odd.
+
+80
+00:04:56.882 --> 00:04:59.846
+Narrator: Also new to the catalog as of Monday: a flaw in Rejetto H.T.T.P.
+
+81
+00:04:59.846 --> 00:05:05.404
+Narrator: File Server, where a weak random number generator lets an attacker forge an admin session and get remote code execution.
+
+82
+00:05:05.404 --> 00:05:07.673
+Narrator: The federal deadline is tomorrow, December third.
+
+83
+00:05:07.673 --> 00:05:09.757
+Narrator: The fix is version three point two point one.
+
+84
+00:05:09.757 --> 00:05:14.111
+Narrator: And a TYPO3 content management information disclosure flaw has a December fourteenth deadline.
+
+85
+00:05:14.111 --> 00:05:17.214
+Narrator: One more reminder: next Tuesday, December eighth, is Patch Tuesday.
+
+86
+00:05:17.214 --> 00:05:18.048
+Narrator: Patch order today?
+
+87
+00:05:18.048 --> 00:05:22.540
+Narrator: Juniper Session Smart first if you have it anywhere, then anything internet-facing running H.F.S.
+
+88
+00:05:22.890 --> 00:05:23.352
+Narrator: A.I. news.
+
+89
+00:05:23.352 --> 00:05:24.923
+Narrator: Amazon released Ergo at re:Invent.
+
+90
+00:05:24.923 --> 00:05:32.454
+Narrator: It's an open-weight mixture of experts model with one point one trillion total parameters, about fifty-five billion active, and a one million token context window.
+
+91
+00:05:32.454 --> 00:05:37.075
+Narrator: It's free to download from Hugging Face, and it's on Bedrock at one dollar per million input tokens.
+
+92
+00:05:37.075 --> 00:05:45.900
+Narrator: Now, before you get excited about running it at home: the smallest version is a six hundred twenty-six gigabyte download, and the guides call for data center class G.P.U.s or a pair of D.G.X.
+
+93
+00:05:45.900 --> 00:05:46.316
+Narrator: Stations.
+
+94
+00:05:46.316 --> 00:05:47.332
+Narrator: Not a weekend project.
+
+95
+00:05:47.682 --> 00:05:51.676
+Narrator: More realistic for local work: Nvidia says its Sync app now clusters up to eight D.G.X.
+
+96
+00:05:51.676 --> 00:05:56.543
+Narrator: Spark systems, each with one hundred twenty-eight gigabytes of unified memory, for about a terabyte total.
+
+97
+00:05:56.543 --> 00:06:00.445
+Narrator: That's pricey, roughly fifty-five thousand dollars for eight boxes before networking.
+
+98
+00:06:00.445 --> 00:06:05.954
+Narrator: Nvidia also showed OpenShell, a sandbox for local A.I. agents that limits what folders and resources an agent can touch.
+
+99
+00:06:05.954 --> 00:06:14.172
+Narrator: And Thinking Machines' Inkling two Mini, a twenty-six billion parameter model, has weights on Hugging Face and runs in sixteen gigabytes of video memory at three-bit quantization.
+
+100
+00:06:14.522 --> 00:06:15.455
+Narrator: Quick big tech hits.
+
+101
+00:06:15.455 --> 00:06:20.726
+Narrator: Google is letting users opt out of A.I. training without turning off Search history, reversing an earlier policy.
+
+102
+00:06:20.726 --> 00:06:25.158
+Narrator: OpenAI and A.W.S. expanded their partnership at re:Invent, with a focus on enterprise security.
+
+103
+00:06:25.158 --> 00:06:27.770
+Narrator: And Anthropic released a Claude app for the Apple Watch.
+
+104
+00:06:28.120 --> 00:06:29.330
+Narrator: Let's recap your action items.
+
+105
+00:06:29.330 --> 00:06:31.829
+Narrator: One: if any client runs Juniper Session Smart, patch it today.
+
+106
+00:06:31.829 --> 00:06:32.716
+Narrator: There's no workaround.
+
+107
+00:06:32.716 --> 00:06:35.901
+Narrator: Two: check for Rejetto H.F.S. exposure, since the federal deadline is tomorrow.
+
+108
+00:06:35.901 --> 00:06:39.006
+Narrator: Three: pull the Windows companion apps from Intune before December sixteenth.
+
+109
+00:06:39.006 --> 00:06:42.836
+Narrator: Four: run the S.M.S. and voice audit in Entra and start the passkey push before February first.
+
+110
+00:06:42.836 --> 00:06:45.699
+Narrator: Five: plan for Patch Tuesday next week, and bring an umbrella Thursday.
+
+111
+00:06:46.049 --> 00:06:47.141
+Narrator: That's your Daily Briefing.
+
+112
+00:06:47.141 --> 00:06:48.233
+Narrator: Thanks for listening, Chad.
+
+113
+00:06:48.233 --> 00:06:50.742
+Narrator: Have a great Wednesday, stay dry, and I'll catch you tomorrow.
