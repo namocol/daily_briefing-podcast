@@ -1,0 +1,425 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.862
+Narrator: Good morning, Chad!
+
+2
+00:00:00.862 --> 00:00:03.811
+Narrator: It's Friday, December 4, and welcome back to your Daily Briefing.
+
+3
+00:00:03.811 --> 00:00:13.248
+Narrator: Today: the N.S.A. and eight tech giants sound the alarm on encryption, a deadline to claim money back for last month's Microsoft 365 outage, and a backup plugin zero-day that just landed on the C.I.S.A. list.
+
+4
+00:00:13.598 --> 00:00:14.680
+Narrator: Let's start with the sky.
+
+5
+00:00:14.680 --> 00:00:21.561
+Narrator: The National Weather Service forecast for the D.F.W. area has today sunny and mild, with a high around seventy-six and light southwest winds turning southeast.
+
+6
+00:00:21.561 --> 00:00:24.548
+Narrator: Tonight stays dry, with clouds rolling in and a low near fifty-eight.
+
+7
+00:00:24.548 --> 00:00:29.006
+Narrator: Saturday looks similar, warm and breezy, with gusts in the upper twenties and a small rain chance late.
+
+8
+00:00:29.006 --> 00:00:30.174
+Narrator: Sunday is the day to watch.
+
+9
+00:00:30.174 --> 00:00:37.099
+Narrator: Rain chances climb to around eighty percent, with possible thunderstorms in the afternoon and evening, gusty northwest winds, and a strong cold front behind it.
+
+10
+00:00:37.099 --> 00:00:39.826
+Narrator: Lows drop into the thirties and low forties Monday and Tuesday.
+
+11
+00:00:39.826 --> 00:00:42.076
+Narrator: No watches or warnings for Tarrant County right now.
+
+12
+00:00:42.076 --> 00:00:44.803
+Narrator: So if Sunday services include anything outdoors, have a plan B.
+
+13
+00:00:45.153 --> 00:00:46.753
+Narrator: Closer to home, the big local story.
+
+14
+00:00:46.753 --> 00:00:51.509
+Narrator: Fort Worth Mayor Mattie Parker announced Thursday that she will not seek reelection in twenty twenty-seven.
+
+15
+00:00:51.509 --> 00:00:59.644
+Narrator: She's been mayor since June of twenty twenty-one, and she said the decision is about family, not politics, citing raising her kids, multiple careers, and helping care for her parents.
+
+16
+00:00:59.644 --> 00:01:03.956
+Narrator: The election is May first, and candidate filing runs January twelfth through February thirteenth.
+
+17
+00:01:03.956 --> 00:01:07.868
+Narrator: Four people have already filed campaign treasurer paperwork, signaling they plan to run.
+
+18
+00:01:07.868 --> 00:01:09.424
+Narrator: Expect that field to fill out fast.
+
+19
+00:01:09.774 --> 00:01:11.040
+Narrator: A couple of quick local hits.
+
+20
+00:01:11.040 --> 00:01:16.148
+Narrator: The Fort Worth Report says H-E-B is focusing on a north Arlington site for a new store to anchor a major development.
+
+21
+00:01:16.148 --> 00:01:20.470
+Narrator: And the Fort Worth Stock Show and Rodeo was named twenty twenty-six Large Indoor Rodeo of the Year.
+
+22
+00:01:20.470 --> 00:01:21.256
+Narrator: Now the headlines.
+
+23
+00:01:21.256 --> 00:01:22.129
+Narrator: First, Nvidia C.E.O.
+
+24
+00:01:22.129 --> 00:01:26.320
+Narrator: Jensen Huang spent about three and a half hours before the Senate Banking Committee on Thursday.
+
+25
+00:01:26.320 --> 00:01:34.266
+Narrator: He acknowledged that computers containing Nvidia chips are being smuggled, while saying the company has not sold restricted chips to customers it believed would divert them to China.
+
+26
+00:01:34.266 --> 00:01:38.807
+Narrator: Senator Elizabeth Warren said she'll refer his testimony to the Justice Department for a perjury review.
+
+27
+00:01:38.807 --> 00:01:42.387
+Narrator: Separately, Nvidia says it will cooperate with an S.E.C. accounting investigation.
+
+28
+00:01:42.737 --> 00:01:43.842
+Narrator: Second, the Middle East.
+
+29
+00:01:43.842 --> 00:01:50.842
+Narrator: Saudi-led coalition air defenses intercepted a Houthi cruise missile aimed toward the Riyadh region early Friday, with no damage or casualties reported.
+
+30
+00:01:50.842 --> 00:01:51.625
+Narrator: And in Gaza, U.N.
+
+31
+00:01:51.625 --> 00:01:58.395
+Narrator: Secretary-General Antonio Guterres urged Israel to open more crossings after heavy rain flooded or damaged more than twenty-eight hundred shelters.
+
+32
+00:01:58.745 --> 00:01:59.487
+Narrator: Third, Washington.
+
+33
+00:01:59.487 --> 00:02:05.048
+Narrator: The Senate passed the Epstein Files Transparency Act Two by unanimous consent, after the House passed it four hundred nineteen to four.
+
+34
+00:02:05.048 --> 00:02:09.785
+Narrator: The Justice Department called it deeply flawed, and the White House hasn't said whether the President will sign it.
+
+35
+00:02:09.785 --> 00:02:13.039
+Narrator: Also worth knowing: federal agencies are only funded through December eleventh.
+
+36
+00:02:13.389 --> 00:02:13.883
+Narrator: Okay, money.
+
+37
+00:02:13.883 --> 00:02:19.449
+Narrator: On Thursday, the Dow slipped about a hundred points, or two tenths of a percent, to roughly fifty-one thousand one hundred fifty-seven.
+
+38
+00:02:19.449 --> 00:02:21.098
+Narrator: That snapped a seven-day winning streak.
+
+39
+00:02:21.098 --> 00:02:25.345
+Narrator: The S and P five hundred edged up less than a tenth of a percent to about seventy-four hundred and six.
+
+40
+00:02:25.345 --> 00:02:29.633
+Narrator: The Nasdaq gained about a third of a percent to around twenty-four thousand seven hundred seventy-three.
+
+41
+00:02:29.633 --> 00:02:30.210
+Narrator: Chips ran hot.
+
+42
+00:02:30.210 --> 00:02:35.240
+Narrator: A.M.D. jumped about seven percent, Micron nearly six, and the Philadelphia semiconductor index gained almost four percent.
+
+43
+00:02:35.240 --> 00:02:37.631
+Narrator: Salesforce fell about five percent and dragged on the Dow.
+
+44
+00:02:37.631 --> 00:02:40.187
+Narrator: Nvidia slipped less than one percent during the Huang hearing.
+
+45
+00:02:40.187 --> 00:02:44.104
+Narrator: Bitcoin had a rough day, sliding to a two-year low near fifty-one thousand six hundred dollars.
+
+46
+00:02:44.104 --> 00:02:45.094
+Narrator: More on why in a second.
+
+47
+00:02:45.094 --> 00:02:47.650
+Narrator: Today at eight thirty Eastern, the November jobs report drops.
+
+48
+00:02:47.650 --> 00:02:51.608
+Narrator: Economists expect about eighty thousand jobs and unemployment holding at four point one percent.
+
+49
+00:02:51.608 --> 00:02:55.854
+Narrator: It's the last big labor number before next week's Fed meeting, where markets widely expect a rate hike.
+
+50
+00:02:55.854 --> 00:02:59.606
+Narrator: I didn't get fresh numbers on the ten-year yield or gold this morning, so we'll skip those.
+
+51
+00:02:59.956 --> 00:03:02.177
+Narrator: Alright, here's the story of the day for you, Chad.
+
+52
+00:03:02.177 --> 00:03:12.150
+Narrator: The N.S.A., C.I.S.A., and the Office of the National Cyber Director issued a joint statement saying A.I. companies have disclosed, quote, recent discoveries that impact the security of some cryptographic systems currently in use.
+
+53
+00:03:12.150 --> 00:03:15.024
+Narrator: The agencies stressed this is not an immediate, widespread threat.
+
+54
+00:03:15.024 --> 00:03:21.774
+Narrator: But the N.S.A. separately told owners of the most sensitive national security systems to immediately accelerate their move to quantum-resistant encryption.
+
+55
+00:03:21.774 --> 00:03:29.744
+Narrator: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued their own joint statement backing a move to the N.I.S.T. post-quantum standards as soon as possible.
+
+56
+00:03:29.744 --> 00:03:32.357
+Narrator: Nobody said which company made the discovery or what it was.
+
+57
+00:03:32.357 --> 00:03:34.491
+Narrator: The guidance doesn't say any algorithm is broken.
+
+58
+00:03:34.491 --> 00:03:40.022
+Narrator: For systems that can't be upgraded yet, it suggests bigger key sizes, like three thousand seventy-two bit R.S.A., as a stopgap.
+
+59
+00:03:40.022 --> 00:03:41.546
+Narrator: The market heard it loud and clear.
+
+60
+00:03:41.546 --> 00:03:47.599
+Narrator: Bitcoin and Ether rely on elliptic curve signatures, and more than a billion dollars in leveraged crypto bets got liquidated in four hours.
+
+61
+00:03:47.599 --> 00:03:48.819
+Narrator: Cybersecurity stocks jumped.
+
+62
+00:03:49.169 --> 00:03:50.036
+Narrator: Why it matters to you.
+
+63
+00:03:50.036 --> 00:03:53.308
+Narrator: Wearing your C.I.S.S.P. hat, this is a crypto-inventory moment, not a panic moment.
+
+64
+00:03:53.308 --> 00:03:59.420
+Narrator: Start a list of where your church and your client tenants depend on R.S.A. and elliptic curve: certificates, V.P.N.s, firewalls, code signing, S.S.H. keys.
+
+65
+00:03:59.420 --> 00:04:01.312
+Narrator: Ask your vendors for their post-quantum roadmap.
+
+66
+00:04:01.312 --> 00:04:06.043
+Narrator: You don't have to rip anything out today, but you want to know where the bodies are buried before the guidance tightens.
+
+67
+00:04:06.393 --> 00:04:07.237
+Narrator: Now, Microsoft 365.
+
+68
+00:04:07.237 --> 00:04:10.170
+Narrator: Remember the big outage from November twelfth into the thirteenth?
+
+69
+00:04:10.170 --> 00:04:17.011
+Narrator: It ran almost twenty-four hours, and Exchange Online took the worst of it, with knock-on failures in Teams, Copilot, Defender X.D.R., Purview, and Intune.
+
+70
+00:04:17.011 --> 00:04:23.986
+Narrator: Microsoft's post-incident report blames a latent Windows defect on its networking gateway servers, made worse by traffic shifts and capacity already offline.
+
+71
+00:04:23.986 --> 00:04:24.608
+Narrator: Not an attack.
+
+72
+00:04:24.608 --> 00:04:26.252
+Narrator: Here's the one you'll want to act on.
+
+73
+00:04:26.252 --> 00:04:32.872
+Narrator: A tenant down for the full day lands around ninety-six point seven percent uptime for November, which falls in the fifty percent service credit tier.
+
+74
+00:04:32.872 --> 00:04:34.027
+Narrator: Credits are not automatic.
+
+75
+00:04:34.027 --> 00:04:38.292
+Narrator: An admin has to file the claim with incident details, and the deadline is December thirty-first.
+
+76
+00:04:38.292 --> 00:04:42.646
+Narrator: So for each of your M.S.P. tenants, pull the service health record, document the impact, and file.
+
+77
+00:04:42.646 --> 00:04:48.466
+Narrator: While you're at it, make sure every client has an out-of-band way to communicate and a backup that lives outside Microsoft's cloud.
+
+78
+00:04:48.466 --> 00:04:50.243
+Narrator: No new Entra-specific emergencies today.
+
+79
+00:04:50.593 --> 00:04:51.467
+Narrator: Threats and C.V.E.s.
+
+80
+00:04:51.467 --> 00:04:57.630
+Narrator: C.I.S.A. added an Acronis Backup plugin flaw for c-Panel and W.H.M. and for Plesk to the Known Exploited Vulnerabilities catalog on Thursday.
+
+81
+00:04:57.630 --> 00:05:04.492
+Narrator: It's an incorrect authorization bug that lets unauthenticated attackers get at sensitive information, and Acronis says it's seeing limited, targeted attacks.
+
+82
+00:05:04.492 --> 00:05:06.284
+Narrator: Federal due date is December seventeenth.
+
+83
+00:05:06.284 --> 00:05:09.738
+Narrator: The fix for c-Panel is to move to the patched one point nine point three build.
+
+84
+00:05:09.738 --> 00:05:13.234
+Narrator: If you're on one point nine point four, roll back, because that line has no fix.
+
+85
+00:05:13.234 --> 00:05:16.469
+Narrator: Also check your protection plans for pre and post commands you didn't add.
+
+86
+00:05:16.469 --> 00:05:26.828
+Narrator: Other exploited items this week: a Drupal core takeover flaw in sites left in an incomplete install state, Rejetto H.F.S. three with forgeable admin cookies, and Mitel MiCollab, which still has no patch, so use Mitel's hardening scripts.
+
+87
+00:05:26.828 --> 00:05:33.341
+Narrator: And JetBrains TeamCity has a critical agent impersonation bug with exploit attempts reported, even though JetBrains says it hasn't seen exploitation.
+
+88
+00:05:33.341 --> 00:05:35.395
+Narrator: Patch priority: anything internet-facing first.
+
+89
+00:05:35.395 --> 00:05:38.367
+Narrator: Acronis, Drupal, and TeamCity if you run them, then lock down Mitel.
+
+90
+00:05:38.717 --> 00:05:39.184
+Narrator: A.I. news.
+
+91
+00:05:39.184 --> 00:05:46.744
+Narrator: Amazon released Ergo, an open-weights model focused on coding and agent tasks, priced at one dollar per million input tokens and three dollars per million output.
+
+92
+00:05:46.744 --> 00:05:53.418
+Narrator: Amazon also unveiled its Trainium three S.R. inference chip and says it'll sell its own A.I. chips to other companies, a direct shot at Nvidia.
+
+93
+00:05:53.418 --> 00:05:58.784
+Narrator: Anthropic announced Claude on-premises through A.W.S., so enterprises can run its models in their own data centers.
+
+94
+00:05:58.784 --> 00:06:02.378
+Narrator: OpenAI's Dots agent product is now available worldwide to paid ChatGPT tiers.
+
+95
+00:06:02.378 --> 00:06:09.751
+Narrator: And for your local L.L.M. side, a startup called Mirai previewed an offline assistant for Apple Silicon Macs, in closed beta, requiring mac O.S. twenty-seven.
+
+96
+00:06:10.101 --> 00:06:10.979
+Narrator: Big tech quick hits.
+
+97
+00:06:10.979 --> 00:06:17.386
+Narrator: Apple sued OpenAI, alleging it used at least four hundred eighty-one trade secrets copied by a former Apple executive, and OpenAI has countersued.
+
+98
+00:06:17.386 --> 00:06:20.634
+Narrator: Google announced a seventeen billion dollar data center campus in Georgia.
+
+99
+00:06:20.634 --> 00:06:25.725
+Narrator: Meta is reportedly close to leasing A.I. chips from a Google and Blackstone venture for tens of billions of dollars.
+
+100
+00:06:25.725 --> 00:06:27.217
+Narrator: Let's wrap with your action items.
+
+101
+00:06:27.217 --> 00:06:32.308
+Narrator: One, file Microsoft 365 S.L.A. credit claims for the November outage before December thirty-first, tenant by tenant.
+
+102
+00:06:32.308 --> 00:06:38.539
+Narrator: Two, if anyone runs the Acronis Backup plugin on c-Panel or Plesk, patch or roll back now, ahead of the December seventeenth federal deadline.
+
+103
+00:06:38.539 --> 00:06:43.498
+Narrator: Three, start a cryptography inventory, R.S.A. and elliptic curve, and ask vendors about their post-quantum plans.
+
+104
+00:06:43.498 --> 00:06:45.210
+Narrator: And four, keep an eye on Sunday storms.
+
+105
+00:06:45.560 --> 00:06:46.696
+Narrator: That's your Daily Briefing.
+
+106
+00:06:46.696 --> 00:06:50.019
+Narrator: Enjoy the warm Friday, have a great weekend, and I'll talk to you Monday, Chad.
